@@ -1,0 +1,24 @@
+# Configuración MCP activa y credenciales privadas (NUNCA subir al repositorio)
+mcp_config.json
+.agents/mcp_config.json
+_agents/mcp_config.json
+.agent/mcp_config.json
+_agent/mcp_config.json
+mcp_oauth_tokens.json
+mcp-oauth-tokens.json
+*client_secret*.json
+*credentials*.json
+*token*.json
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos temporales y respaldos de Antigravity / sistema operativo
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini

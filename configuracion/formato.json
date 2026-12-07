@@ -1,0 +1,28 @@
+{
+    "norma": "APA 7",
+    "idioma": "es",
+    "pagina": {
+        "tamano": "A4",
+        "margen_superior_cm": 2.54,
+        "margen_inferior_cm": 2.54,
+        "margen_izquierdo_cm": 2.54,
+        "margen_derecho_cm": 2.54
+    },
+    "texto": {
+        "fuente": "Times New Roman",
+        "tamano_pt": 12,
+        "interlineado": 2.0,
+        "alineacion": "izquierda",
+        "sangria_primera_linea_cm": 1.27
+    },
+    "referencias": {
+        "orden": "alfabetico",
+        "sangria_francesa_cm": 1.27,
+        "verificar_fuentes": true
+    },
+    "portada": {
+        "habilitada": true,
+        "pagina_independiente": true
+    },
+    "numeracion_paginas": true
+}

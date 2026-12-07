@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+        "googleDocs": {
+            "serverUrl": "https://docsmcp.googleapis.com/mcp/v1",
+            "headers": {
+                "Authorization": "Bearer REEMPLAZAR_CON_ACCESS_TOKEN"
+            }
+        },
+        "googleDrive": {
+            "serverUrl": "https://drivemcp.googleapis.com/mcp/v1",
+            "headers": {
+                "Authorization": "Bearer REEMPLAZAR_CON_ACCESS_TOKEN"
+            }
+        }
+    }
+}
