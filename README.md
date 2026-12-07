@@ -62,7 +62,7 @@ Sigue estos pasos una única vez para habilitar los servicios oficiales en tu cu
    - *(Si la interfaz muestra la casilla para autorizar el cliente para agentes de IA, actívala según corresponda).*
 8. **Registrar la URI de redireccionamiento autorizada:**
    - En la sección **Authorized redirect URIs**, haz clic en **+ Add URI** y escribe exactamente:
-
+9. Para habilitar rapidamente ingresar a https://developers.google.com/workspace/guides/configure-mcp-servers e ingresar a configuración rápida para uso personal 
 ```text
 https://developers.google.com/oauthplayground
 ```
